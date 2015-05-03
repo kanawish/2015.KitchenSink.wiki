@@ -2,9 +2,9 @@ Welcome to the 2015.KitchenSink wiki!
 
 # Intro
 
-This project aims to create a best-of-breed example for Android projects. In the hopes this will catch on, we'll also try to make the example useful on their own right.
+This project aims to create a best-of-breed example for Android projects. In the hopes this will catch on, we'll also try to make the examples useful on their own right.
 
-For phase 1, we'll try to create various tools that can be fun to use during our actual MeetUps. 
+For phase 1, let's try to create various tools that can be fun to use during our actual MeetUps. 
 
 ## Attendance Counter
 
